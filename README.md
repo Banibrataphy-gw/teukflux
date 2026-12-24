@@ -11,7 +11,7 @@ from a point particle on a **circular equatorial orbit** around a Kerr black hol
 - Fluxes are computed both at infinity and through the horizon, with the Teukolsky–Starobinsky
   constant used for the horizon flux.
 - Precision is adjustable (`dps`, the working precision, default 30 digits). Cancellation costs
-  the fluxes some of these digits, typically about 10, setting `dps` to higher value for the accuracy you need.
+  the fluxes some of these digits, typically about 10, set `dps` to higher value for the accuracy you need.
 - Each mode carries a Wronskian check of the radial solution (`mode.wronskian_error`). It does
   not test the spheroidal harmonic.
 
