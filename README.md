@@ -1,8 +1,7 @@
 # teukflux
 
 A frequency-domain Teukolsky solver for gravitational-wave energy and angular-momentum fluxes
-from a point particle on a **circular equatorial orbit** around a Kerr black hole, in
-arbitrary-precision arithmetic (`mpmath`).
+from a point particle on a **circular equatorial orbit** around a Kerr black hole.
 
 - Spin-weight s = −2 radial Teukolsky equation. The solution is built from a Frobenius series
   at the horizon, high-order Taylor stepping in between, and an optimally truncated asymptotic
@@ -12,13 +11,11 @@ arbitrary-precision arithmetic (`mpmath`).
 - Fluxes are computed both at infinity and through the horizon, with the Teukolsky–Starobinsky
   constant used for the horizon flux.
 - Precision is adjustable (`dps`, the working precision, default 30 digits). Cancellation costs
-  the fluxes some of these digits, typically about 10, so set `dps` higher than the accuracy
-  you need.
+  the fluxes some of these digits, typically about 10, setting `dps` to higher value for the accuracy you need.
 - Each mode carries a Wronskian check of the radial solution (`mode.wronskian_error`). It does
   not test the spheroidal harmonic.
 
-The method and conventions are derived step by step in the accompanying note,
-*Gravitational waves from the Teukolsky equation in Kerr* (link: TODO).
+
 
 ## Installation
 
@@ -102,12 +99,11 @@ Runtime: about 3 s per mode at 30 digits on a laptop, a little less with `gmpy2`
 
 ## Limitations
 
-Circular equatorial orbits only; no eccentric or inclined orbits, and no waveforms beyond the
-mode amplitudes Z.
+Circular equatorial orbits only; no eccentric or inclined orbits, and no full waveforms.
 
 ## Citing
 
-If you use this code, please cite the accompanying note (TODO: arXiv/DOI) and this repository
+If you use this code, please cite this repository
 (see `CITATION.cff`).
 
 ## License
