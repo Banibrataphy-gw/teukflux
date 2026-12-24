@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "teukflux"
+version = "0.1.0"
+description = "Frequency-domain Teukolsky solver: gravitational-wave fluxes from a point particle on a circular equatorial Kerr orbit"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Banibrata Sarkar" }]
+requires-python = ">=3.9"
+dependencies = ["mpmath>=1.2", "sympy>=1.9"]
+keywords = ["gravitational waves", "Teukolsky equation", "Kerr", "black hole perturbation theory", "EMRI"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Intended Audience :: Science/Research",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "numpy"]
+
+[project.urls]
+Homepage = "https://github.com/Banibrataphy-gw/teukflux"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

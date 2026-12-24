@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "teukflux: gravitational-wave fluxes from circular equatorial Kerr orbits via the Teukolsky equation"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/Banibrataphy-gw/teukflux"
+authors:
+  - family-names: Sarkar
+    given-names: Banibrata
+keywords:
+  - gravitational waves
+  - Teukolsky equation
+  - Kerr
+  - black hole perturbation theory
+  - EMRI
